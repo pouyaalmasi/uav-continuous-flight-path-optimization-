@@ -26,6 +26,6 @@ This project proposes a **novel meta-heuristic-driven continuous flight path opt
 ---
 
 ### Citation
-If you use this work, please cite the related study (add citation details once published).  
+If you use this work, please cite the related study.  
 
 ---
